@@ -1,0 +1,20 @@
+{
+  "name": "adbshellexecuter",
+  "package": "adbshellexecuter",
+  "version": "1.0.0",
+  "title": "مكتبة adbshellexecuter للغة APL",
+  "description": "مكتبة adbshellexecuter للغة APL. كلمات عربية للغة APL تلف حزمة adbshellexecuter.",
+  "entry": "adbshellexecuter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adbshellexecuter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adbshellexecuter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adbshellexecuter"
+}
